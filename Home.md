@@ -1,0 +1,1 @@
+[https://dzone.com/articles/how-single-page-web-applications-actually-work](SPA - Single page application)
